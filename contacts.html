@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #ffffff;
+      overflow-x: hidden;
+      animation: fadeIn 1.5s ease;
+      position: relative;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      margin-top: 2rem;
+      font-weight: 800;
+    }
+    p {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+    .contact-links a {
+      font-size: 2rem;
+      color: #ffed4d;
+      transition: transform 0.3s, color 0.3s;
+    }
+    .contact-links a:hover {
+      transform: scale(1.2);
+      color: white;
+    }
+    .home-btn {
+      display: block;
+      margin: 3rem auto 0;
+      padding: 0.7rem 2rem;
+      background: #ffed4d;
+      color: #1e3c72;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      text-align: center;
+      width: fit-content;
+      transition:background 0.3s, transform 0.3s;
+    }
+    .home-btn:hover {
+      background: white;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Contact Me</h1>
+  <p>Feel free to reach out through any of the platforms below:</p>
+
+  <div class="contact-links">
+    <a href="aashkasomani1611@gmail.com" target="_blank" title="Email">
+      <i class="fas fa-envelope"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/aashka-somani-a7a870292" target="_blank" title="LinkedIn">
+      <i class="fab fa-linkedin"></i>
+    </a>
+    <a href="https://github.com/aashkas16" target="_blank" title="GitHub">
+      <i class="fab fa-github"></i>
+    </a>
+    <a href="https://Instagram.com/aashka16_" target="_blank" title="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </div>
+
+  <a href="ppw.html" class="home-btn">🏠 Go to Home</a>
+
+</body>
+</html>

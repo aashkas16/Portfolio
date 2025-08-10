@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #ffffff;
+      overflow-x: hidden;
+      animation: fadeIn 1.5s ease;
+      position: relative;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .background-animation {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.15);
+      animation: move 25s linear infinite;
+    }
+    .circle:nth-child(1) { width: 80px; height: 80px; left: 10%; top: 20%; }
+    .circle:nth-child(2) { width: 100px; height: 100px; left: 70%; top: 30%; animation-duration: 30s; }
+    .circle:nth-child(3) { width: 60px; height: 60px; left: 50%; top: 70%; animation-duration: 20s; }
+    .circle:nth-child(4) { width: 120px; height: 120px; left: 30%; top: 60%; animation-duration: 35s; }
+    .circle:nth-child(5) { width: 40px; height: 40px; left: 80%; top: 10%; animation-duration: 28s; }
+    @keyframes move {
+      0% { transform: translateY(0) rotate(0deg); opacity: 0.5; }
+      100% { transform: translateY(-1000px) rotate(720deg); opacity: 0; }
+    }
+    header {
+      padding: 2rem;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(10px);
+    }
+    header h1 { font-size: 3rem; font-weight: 800; }
+    header p span.typing {
+      min-width: 20ch;
+      border-right: 2px solid #fff;
+      animation: blink 0.7s infinite step-end;
+    }
+    header p { font-size: 1.2rem; margin-top: 0.5rem; min-height: 1.5em; }
+    @keyframes blink { 50% { border-color: transparent; } }
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+    .nav-links a {
+      color: #ffed4d;
+      font-weight: bold;
+      text-decoration: none;
+      border: 2px solid #ffed4d;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      transition: background 0.3s, transform 0.3s;
+    }
+    .nav-links a:hover {
+      background: #ffed4d;
+      color: #1e3c72;
+      transform: scale(1.05);
+    }
+    .profile {
+      margin: 2rem auto;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 4px solid #fff;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+      animation: float 4s ease-in-out infinite;
+    }
+    .profile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      transition: transform 0.5s ease, opacity 0.5s ease;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    .card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .card h2 {
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+      color: #ffed4d;
+    }
+
+    /* UPDATED SKILLS ICONS FOR 2 ROWS */
+    .skills-icons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 1rem 0;
+    }
+    .skills-icons .icon-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #fff;
+      flex: 0 0 calc(100% / 5 - 1.5rem); /* 5 icons per row */
+    }
+    .skills-icons i {
+      font-size: 2rem;
+      padding: 1rem;
+      border: 2px solid #fff;
+      border-radius: 10px;
+      transition: all 0.3s;
+    }
+    .skills-icons i:hover {
+      transform: scale(1.2);
+      background-color: #ffffff22;
+    }
+    .skills-icons p {
+      font-size: 14px;
+      margin-top: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(0, 0, 0, 0.2);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="background-animation">
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+  </div>
+
+  <header>
+    <div class="profile">
+      <img src="Ash.jpg" alt="Aashka's Profile Picture">
+    </div>
+    <h1>Aashka Somani</h1>
+    <p><span class="typing">|</span></p>
+    <div class="nav-links">
+      <a href="projects.html" target="_blank">Projects</a>
+      <a href="contacts.html" target="_blank">Contact</a>
+      <a href="c:\Users\HP\Desktop\SVIT\Aashka_Resume.pdf" target="_blank">Resume</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        I'm currently pursuing my Bachelor's in Information Technology, with a keen interest in web development, UI/UX design, and emerging tech like AI and data science.
+        I enjoy turning ideas into real-world digital solutions and am constantly seeking new challenges to grow and improve my skills.
+        <br>
+        💡 Dedicated to exploring IT innovations and shaping the future through technology.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Achievements</h2>
+      <ul>
+        <li>🏆 Ranked 1st in PPT Competition held in SVICA.</li>
+        <li>📜 Completed training via Acmegrade in ML with Python.</li>
+        <li>👨‍💻 Attended a webinar on designing and animations with AI via TOPS Technologies.</li>
+        <li>🎓 Completed 1-month internship at Compucare, India Pvt. Ltd as a Sales intern.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Technical Skills</h2>
+      <div class="skills-icons">
+        <div class="icon-item"><i class="fab fa-html5" style="color:#e34c26;"></i><p>HTML5</p></div>
+        <div class="icon-item"><i class="fab fa-css3-alt" style="color:#264de4;"></i><p>CSS3</p></div>
+        <div class="icon-item"><i class="fab fa-js" style="color:#f0db4f;"></i><p>JavaScript</p></div>
+        <div class="icon-item"><i class="fab fa-java" style="color:#007396;"></i><p>Java</p></div>
+        <div class="icon-item"><i class="fab fa-php" style="color:#777bb4;"></i><p>PHP</p></div>
+        <div class="icon-item"><i class="fas fa-database" style="color:#f29111;"></i><p>MySQL</p></div>
+        <div class="icon-item"><i class="devicon-oracle-original" style="color:#f80000;"></i><p>Oracle</p></div>
+        <div class="icon-item"><i class="devicon-mysql-plain" style="color:#00758f;"></i><p>MySQL</p></div>
+        <div class="icon-item"><i class="devicon-vscode-plain" style="color:#0078d7;"></i><p>VS Code</p></div>
+      </div>
+    </div>
+<div class="card">
+    <h2>Soft Skills</h2>
+    <ul style="list-style: none; padding-left: 0; text-align:left;">
+      <li>🤝 Teamwork & Collaboration</li>
+      <li>🗣️ Communication Skills</li>
+      <li>🎯 Problem Solving</li>
+      <li>⏱️ Time Management</li>
+      <li>💡 Creativity & Innovation</li>
+    </ul>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Aashka Somani. All rights reserved.
+  </footer>
+
+  <script>
+    const text = "A BScIT Student | Passionate about Web Designing & Dedicated to Emerging New Technologies";
+    const typingElement = document.querySelector(".typing");
+    let i = 0;
+    function type() {
+      if (i === 0) typingElement.innerHTML = "";
+      if (i < text.length) {
+        typingElement.innerHTML += text.charAt(i);
+        i++;
+        setTimeout(type, 40);
+      }
+    }
+    type();
+
+    // Scroll animation
+    const cards = document.querySelectorAll('.card');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.1 });
+    cards.forEach(card => observer.observe(card));
+  </script>
+</body>
+</html>

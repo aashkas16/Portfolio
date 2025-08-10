@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* Same style as main portfolio */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #ffffff;
+      overflow-x: hidden;
+      animation: fadeIn 1.5s ease;
+      position: relative;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h1 {
+      color: #ffed4d;
+      text-align: center;
+      font-size: 3rem;
+      margin-top: 2rem;
+      font-weight: 800;
+    }
+    h3 {
+      text-align: center;
+    }
+    p {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .home-btn {
+      display: block;
+      margin: 3rem auto 0;
+      padding: 0.7rem 2rem;
+      background: #ffed4d;
+      color: #1e3c72;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      text-align: center;
+      width: fit-content;
+      transition: background 0.3s, transform 0.3s;
+    }
+    .home-btn:hover {
+      background: white;
+      transform: scale(1.05);
+    }
+    .projects-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      padding: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 5px 20px rgba(0,0,0,0.4);
+    }
+
+    .project-title {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #ffcc70;
+    }
+
+    .project-description {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-bottom: 15px;
+      color: #ddd;
+    }
+
+    .project-links a {
+      display: inline-block;
+      margin-right: 10px;
+      text-decoration: none;
+      color: #ffcc70;
+      font-size: 0.9rem;
+    }
+
+    .project-links a:hover {
+      text-decoration: underline;
+    }
+
+    nav {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #ffcc70;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><i>My Projects</i></h1>
+    <h3>Here are some of the projects I have worked on recently.</h3>
+  </header>
+<br>
+  <section class="projects-container">
+    <div class="project-card">
+      <div class="project-title">Weather App</div>
+      <div class="project-description">
+        A weather application built with HTML, CSS, and JavaScript that fetches live weather data using an API and displays it in a clean UI.
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">Complaint Management System</div>
+      <div class="project-description">
+        Java (NetBeans) + MySQL based system to register, update, delete, and track complaints with a user-friendly interface.
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">Personal Portfolio Website</div>
+      <div class="project-description">
+        A fully responsive personal portfolio website showcasing skills, projects, and contact details, styled with CSS animations.
+    </div>
+  </section>
+
+  <nav>
+   <a href="ppw.html" class="home-btn">🏠 Go to Home</a>
+  </nav>
+</body>
+</html>
